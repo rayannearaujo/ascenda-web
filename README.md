@@ -1,84 +1,15 @@
-# Ascenda Web — High-Converting Landing Page
+# Ascenda Web — site em Next.js
 
-> A modern, performance-focused landing page built with React and Vite — designed to convert visitors into clients for a web design studio.
+Páginas: `/` (Home), `/diagnostico`, `/contato`. Tudo gerado como HTML estático (bom para Google e IAs), com título e descrição por página, `sitemap.xml`, `robots.txt` e dados estruturados.
 
-🔗 **Live site:** [ascendaweb.vercel.app](https://ascendaweb.vercel.app)
+## Antes de subir
+1. Copie a pasta `public/images` do projeto atual (Vite) para `public/images` deste projeto. Os nomes já batem: `pag1.webp` … `pag16.webp` (telas do hero e cases) e `proof1.webp` … `proof6.webp` (depoimentos).
+2. Troque `public/logo.svg` pelo arquivo da sua logomarca (o atual é só o nome escrito) e copie o `favicon.svg`.
+3. Confira em `lib/site.js`: e-mail, texto da agenda ("Agenda aberta para dezembro") e quais imagens/números aparecem nos 3 cases.
 
----
-
-## Overview
-
-| | |
-|---|---|
-| **Type** | Business landing page |
-| **Role** | UI Design + Frontend Development |
-| **Stack** | React, Vite, CSS |
-| **Deploy** | Vercel |
-
----
-
-## About the project
-
-Ascenda Web is the landing page for a web design and development studio focused on premium digital experiences.
-
-The page was designed and built with conversion in mind — clear value proposition, structured sections, and a layout that guides the visitor toward taking action.
-
-### Goals
-- Communicate services clearly and professionally
-- Reflect a premium visual identity
-- Perform well on both desktop and mobile
-- Be fast and lightweight (built with Vite)
-
----
-
-## Features
-
-- Responsive layout — mobile-first approach
-- Clean component structure with React
-- Optimized images and assets
-- Fast load time via Vite build
-- CRO-focused layout and copywriting
-
----
-
-## Tech Stack
-
-- **React** — component-based UI
-- **Vite** — fast dev environment and optimized build
-- **CSS** — custom styling, no heavy frameworks
-- **Vercel** — deployment and hosting
-
----
-
-## Running locally
-
-```bash
-# Clone the repo
-git clone https://github.com/rayannearaujo/ascenda-web.git
-
-# Install dependencies
+## Rodar localmente
 npm install
-
-# Start dev server
 npm run dev
-```
 
----
-
-## Project structure
-
-```
-/
-├── public/
-│   └── images/
-├── src/
-│   ├── components/
-│   ├── assets/
-│   └── App.jsx
-├── index.html
-└── vite.config.js
-```
-
----
-
-*Designed and developed by [Rayanne Araújo](https://github.com/rayannearaujo)*
+## Publicar na Vercel (mesmo projeto de hoje)
+Suba estes arquivos no repositório do site (pode ser numa branch nova), e a Vercel detecta Next.js sozinha. Se ela continuar como "Vite", em Settings → Build & Deployment mude o Framework Preset para Next.js.
