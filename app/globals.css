@@ -325,3 +325,7 @@ summary::after{color:var(--destaque)}
 .case img{position:static;width:100%;height:auto;aspect-ratio:1080/776;object-fit:cover;object-position:top}
 .case::after{display:none}
 .case .sobre{position:static;padding:20px 22px 24px}
+/* chamada para o Raio-X automático */
+.raiox-link{display:block;margin-top:6px;padding:14px 18px;border-radius:14px;background:#fff;border:1px solid rgba(61,107,224,.3);color:var(--navy);font-size:.95rem;transition:border-color .2s,box-shadow .2s}
+.raiox-link strong{color:var(--destaque)}
+.raiox-link:hover{border-color:var(--destaque);box-shadow:0 12px 30px -20px rgba(61,107,224,.6)}

@@ -1,0 +1,25 @@
+# Ascenda Web
+
+> Ascenda Web é um estúdio de tecnologia em Fortaleza (CE, Brasil), fundado por Rayanne Araújo, que cria sites, lojas virtuais, sistemas sob medida e automações, e faz diagnóstico de otimização de conversão (CRO). Atende empresas em todo o Brasil e, em inglês, lojas Shopify na Irlanda, Reino Unido e EUA.
+
+## Serviços
+- Diagnóstico de conversão (CRO): análise de página, loja e funil com plano de ação priorizado. Análise gratuita em 24h; diagnóstico completo a partir de R$ 690.
+- Criação de sites, landing pages e lojas virtuais (Shopify, WordPress ou sob medida), com SEO e rastreamento (GA4, GTM, Meta Pixel).
+- Sistemas, apps e automações sob medida (painéis, áreas de cliente, integrações com n8n, CRM e WhatsApp).
+- Em inglês: Shopify CRO audits a partir de US$ 150.
+
+## Páginas
+- [Início (PT)](https://www.ascendaweb.com/)
+- [Diagnóstico de conversão](https://www.ascendaweb.com/diagnostico)
+- [Contato](https://www.ascendaweb.com/contato)
+- [Home (EN)](https://www.ascendaweb.com/en)
+- [Shopify CRO audit (EN)](https://www.ascendaweb.com/en/cro-audit)
+- [Contact (EN)](https://www.ascendaweb.com/en/contact)
+
+## Contato
+- WhatsApp Brasil: +55 85 99771-2771 · contato@ascendaweb.com
+- WhatsApp Irlanda: +353 85 854 1312 · hello@ascendaweb.com
+- Instagram: @ascendaweb
+
+## Ferramenta gratuita
+- [Raio-X de Conversão](https://raiox.ascendaweb.com/): análise automática e gratuita de conversão, confiança e visibilidade de um site, com resultado em segundos.

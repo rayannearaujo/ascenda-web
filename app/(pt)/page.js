@@ -6,7 +6,7 @@ import { wa, cases, depoimentos } from "@/lib/site";
 const I = { seta: <Seta />, whats: <Whats /> };
 
 const servicos = [
-  { t: "Diagnóstico de conversão", d: "Descobrimos por que o tráfego chega e não vira venda, e entregamos o plano de correção em ordem de impacto.", itens: ["Análise de página, loja e funil", "Velocidade, rastreamento e mapa de calor", "Plano de ação priorizado"], href: "/diagnostico", cta: "Ver como funciona" },
+  { t: "Diagnóstico de conversão", d: "Descobrimos por que o tráfego chega e não vira venda, e entregamos o plano de correção em ordem de impacto.", itens: ["Raio-X automático grátis em segundos", "Análise de página, loja e funil", "Plano de ação priorizado"], href: "/diagnostico", cta: "Ver como funciona" },
   { t: "Sites, landing pages e lojas", d: "Sites institucionais, páginas de venda e lojas virtuais feitos para aparecer no Google e transformar visita em contato.", itens: ["Shopify, WordPress ou sob medida", "SEO e Google desde o início", "Pronto para anúncios"], href: "/contato", cta: "Pedir orçamento", destaque: true },
   { t: "Sistemas, apps e automações", d: "Ferramentas sob medida para o processo do seu negócio: menos trabalho manual, menos erro, mais tempo.", itens: ["Painéis e áreas de cliente", "Automações e integrações (n8n)", "CRM, WhatsApp e planilhas conectados"], href: "/contato", cta: "Conversar sobre o projeto" },
 ];

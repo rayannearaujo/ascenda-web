@@ -40,6 +40,10 @@ const faq = [
 export default function CroAudit() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+        "@context": "https://schema.org", "@type": "FAQPage",
+        mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+      }) }} />
       <section className="hero-interno">
         <div className="container duas">
           <div className="cab" style={{ marginBottom: 0 }}>

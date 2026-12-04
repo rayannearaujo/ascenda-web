@@ -1,4 +1,5 @@
 import FormRaioX from "@/components/FormRaioX";
+import { site } from "@/lib/site";
 
 export const metadata = {
   title: "Diagnóstico de conversão para sites e lojas",
@@ -40,11 +41,18 @@ const faq = [
 export default function Diagnostico() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+        "@context": "https://schema.org", "@type": "FAQPage",
+        mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+      }) }} />
       <section className="hero-interno">
         <div className="container duas">
           <div className="cab" style={{ marginBottom: 0 }}>
             <h1>Descubra onde sua página perde vendas. E corrija.</h1>
             <p className="lead">Mande o link. Em até 24 horas você recebe no WhatsApp os 3 pontos que mais travam a sua conversão.</p>
+            <a className="raiox-link" href={site.raiox} target="_blank" rel="noopener">
+              <strong>Quer um resultado agora?</strong> Faça o Raio-X de Conversão automático e veja a nota do seu site em segundos →
+            </a>
           </div>
           <FormRaioX tipo="raiox" lang="pt" />
         </div>

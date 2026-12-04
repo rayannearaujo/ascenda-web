@@ -1,6 +1,7 @@
 import "../globals.css";
 import { Topo, Pilula, Rodape } from "@/components/Chrome";
 import { site } from "@/lib/site";
+import Analytics from "@/components/Analytics";
 
 export const metadata = {
   metadataBase: new URL(site.url),
@@ -15,7 +16,10 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   name: "Ascenda Web",
+  "@id": `${site.url}/#empresa`,
   url: `${site.url}/en`,
+  telephone: "+353 85 854 1312",
+  email: site.emailEn,
   areaServed: ["IE", "GB", "US", "CA", "AU", "BR"],
   availableLanguage: ["English", "Portuguese"],
   sameAs: [site.instagram],
@@ -27,6 +31,7 @@ export default function EnLayout({ children }) {
   return (
     <html lang="en">
       <body>
+        <Analytics />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
         <Topo lang="en" />
         <main>{children}</main>

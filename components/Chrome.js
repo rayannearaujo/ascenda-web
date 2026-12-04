@@ -41,6 +41,7 @@ export function Rodape({ lang = "pt" }) {
         </div>
         <nav aria-label="Footer">
           <Link href={r.audit}>{x.diag}</Link>
+          {lang === "pt" && <a href={site.raiox} target="_blank" rel="noopener">Raio-X de Conversão (grátis)</a>}
           <Link href={r.contact}>{x.contato}</Link>
           <a href={site.instagram} target="_blank" rel="noopener">Instagram</a>
           <a href={wa(x.wa, lang)} target="_blank" rel="noopener">WhatsApp</a>

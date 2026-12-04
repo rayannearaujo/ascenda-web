@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
 import { wa } from "@/lib/site";
+import { registrarLead } from "@/components/Analytics";
 
 const T = {
   pt: {
@@ -35,6 +36,7 @@ export default function FormRaioX({ tipo = "raiox", lang = "pt" }) {
     const linhas = tipo === "raiox"
       ? [`${r.nome}: ${d.nome}`, `${r.link}: ${d.link}`, `${r.invest}: ${d.invest}`, lang === "en" ? `${r.contato}: ${d.contato}` : ""]
       : [`${r.nome}: ${d.nome}`, `${r.servico}: ${d.servico}`, d.msg ? `${r.msg}: ${d.msg}` : ""];
+    registrarLead({ form: tipo, lang, servico: d.servico || null, invest: d.invest || null });
     window.open(wa(`${x.intro}\n\n${linhas.filter(Boolean).join("\n")}`, lang), "_blank", "noopener");
     setEnviado(true);
   }
